@@ -16,11 +16,13 @@ Final-year CS student (2027) building backend systems with **Python / FastAPI**.
 ### 🚀 Featured Project
 
 <a href="https://github.com/sunilchavare/core-api-gateway">
-  <img src="https://github-readme-stats-seven-lake-85.vercel.app/api/pin/?username=sunilchavare&repo=core-api-gateway&theme=default" alt="core-api-gateway repository card" />
+  <img src="https://github-readme-stats-seven-lake-85.vercel.app/api/pin/?username=sunilchavare&repo=core-api-gateway&theme=default&v=2" alt="core-api-gateway repository card" />
 </a>
 
-A FastAPI gateway with JWT auth middleware, bcrypt password hashing, Pydantic v2 validation and Redis-backed rate limiting.
 
+A FastAPI API gateway with rotating refresh tokens, hashed API keys, Redis sliding-window rate limiting, per-service circuit breakers and retries, Prometheus metrics, and load tests. Built with PostgreSQL, Docker Compose and GitHub Actions CI.
+
+[Repository](https://github.com/sunilchavare/core-api-gateway) · [Changelog](https://github.com/sunilchavare/core-api-gateway/blob/main/CHANGELOG.md)
 ---
 
 ### 🛠️ Tech Stack
